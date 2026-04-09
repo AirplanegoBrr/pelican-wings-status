@@ -1,0 +1,15 @@
+{
+    "id": "wings-status",
+    "name": "Wings Status",
+    "author": "AirplaneGobrr",
+    "version": "1.0.0",
+    "description": "Allows you to easily EXPOSE a health check endpoint for wings",
+    "category": "plugin",
+    "url": "https://github.com/AirplanegoBrr/pelican-wings-status",
+    "update_url": null,
+    "namespace": "AirplaneGobrr\\WingsStatus",
+    "class": "WingsStatusPlugin",
+    "panels": ["admin"],
+    "panel_version": null,
+    "composer_packages": null
+}
